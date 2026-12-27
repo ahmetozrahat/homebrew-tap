@@ -1,9 +1,9 @@
 cask "confible" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.12.1"
-  sha256 arm:   "531336a56feca0149bd7fc1fe88a1da30543d4a8966a0faa9ea0ddb8b0837655",
-         intel: "85bd8fe4e6c6839b0a43e5892bf7024e140f756d99f2b8bb285be3451fa00f85"
+  version "2.13.0"
+  sha256 arm:   "f2c2ba5a8fd4203f5c03f363322b15e686a88539e238a9851aa6b72cdf26536b",
+         intel: "fdca24d0edb0fb097809cf7d0a15179eea0f6b648d120722f36247f318b4bb7c"
 
   url "https://github.com/ahmetozrahat/confible-releases/releases/download/v#{version}/Confible-#{version}-#{arch}.dmg"
   name "Confible"
